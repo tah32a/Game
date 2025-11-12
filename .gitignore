@@ -1,0 +1,32 @@
+# Xcode / SwiftPM
+.DS_Store
+.build/
+.swiftpm/
+Package.resolved
+Packages/
+DerivedData/
+*.xcworkspace
+xcuserdata/
+*.xcuserstate
+*.xcodeproj
+
+# Playgrounds
+timeline.xctimeline
+playground.xcworkspace
+
+# macOS
+*.swp
+
+# Swift Package Manager
+/.build
+
+# User settings
+*.swiftsourceinfo
+
+# Temporary
+*.swp
+*~
+
+# Editor directories
+.vscode/
+.idea/
